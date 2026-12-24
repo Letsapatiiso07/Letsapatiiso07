@@ -28,25 +28,33 @@ Predicts loan default on 32,581 real loans. On a held-out test set: ROC AUC 0.94
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Letsapatiiso07/quantum-bess-dispatch"><b>Quantum Battery Dispatch</b></a><br>
+<a href="https://github.com/Letsapatiiso07/quantum-bess-dispatch"><img src="https://raw.githubusercontent.com/Letsapatiiso07/quantum-bess-dispatch/main/results/fig_example_day.png" alt="One day of GB power prices with the best charge and sell times, and how often QAOA measures each schedule"></a><br>
+QAOA on a simulated quantum computer schedules a 50 MW battery on GB power prices for every day of 2025. At depth 10, one measurement finds the best schedule 42% of the time, against 1 in 2,048 for a random guess. A noisy model of an IBM chip limits the useful depth, and an exact classical method still solves the year in 17 ms.<br>
+<sub>Python · Qiskit · Qiskit Aer · NumPy · SciPy (HiGHS)</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/bess-optimization"><b>Battery Dispatch Optimisation</b></a><br>
 <a href="https://github.com/Letsapatiiso07/bess-optimization"><img src="https://raw.githubusercontent.com/Letsapatiiso07/bess-optimization/main/bess_optimization_results.png" alt="Prices, state of charge and battery dispatch over three days"></a><br>
 A linear program for a 100 MW / 200 MWh battery trading real South Australian 5-minute prices. Best possible revenue over three days: $322,987, with 69% from one price spike.<br>
 <sub>Python · SciPy (HiGHS) · pandas</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/aws-weather-pipeline"><b>AWS Weather Pipeline</b></a><br>
 <a href="https://github.com/Letsapatiiso07/aws-weather-pipeline"><img src="https://raw.githubusercontent.com/Letsapatiiso07/aws-weather-pipeline/main/docs/architecture.png" alt="EventBridge triggers Lambda, which writes to S3 and DynamoDB"></a><br>
 A Lambda function on a 15-minute schedule pulls the weather for four South African cities and stores raw JSON in S3 and clean records in DynamoDB.<br>
 <sub>AWS Lambda · EventBridge · S3 · DynamoDB · Python</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/mining_analyzer"><b>Mine Sites from Sentinel-2</b></a><br>
 <a href="https://github.com/Letsapatiiso07/mining_analyzer"><img src="https://raw.githubusercontent.com/Letsapatiiso07/mining_analyzer/main/docs/Tharisa_Platinum_change.png" alt="Tharisa mine in 2017 and 2026 from Sentinel-2, with bare ground change"></a><br>
 Tracks bare ground at five South African mine sites from free Sentinel-2 images, 2017 to 2026. At the Tharisa platinum mine it grew from 7.9 to 9.8 km².<br>
 <sub>Python · rasterio · STAC · Streamlit</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/wind-turbine-optimizer"><b>Wind Turbine Blade Optimiser</b></a><br>
 <a href="https://github.com/Letsapatiiso07/wind-turbine-optimizer"><img src="https://raw.githubusercontent.com/Letsapatiiso07/wind-turbine-optimizer/main/docs/baseline_vs_reference.png" alt="BEM model of the NREL 5 MW turbine against NREL reference power, Cp and thrust curves"></a><br>
@@ -108,7 +116,7 @@ A small CNN on 5,856 real paediatric chest X-rays: test AUC 0.96 against 0.50 fo
 - **Languages:** Python, SQL, TypeScript
 - **Data engineering:** pandas, Apache Airflow, AWS (Lambda, EventBridge, S3, DynamoDB), Databricks, FastAPI, SQLite, MySQL
 - **Machine learning and statistics:** scikit-learn, XGBoost, PyTorch, TensorFlow, time-series backtesting, model evaluation, bootstrap confidence intervals
-- **Engineering and geospatial:** SciPy, linear programming, genetic algorithms, BEM and panel methods, pvlib, Sentinel-2 imagery (STAC, rasterio)
+- **Engineering and geospatial:** SciPy, linear programming, dynamic programming, Qiskit (QAOA, noise simulation), genetic algorithms, BEM and panel methods, pvlib, Sentinel-2 imagery (STAC, rasterio)
 - **Front end and charts:** React, Streamlit, Tailwind CSS, Recharts, Matplotlib
 
 ## Certifications and education
