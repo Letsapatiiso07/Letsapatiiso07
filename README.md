@@ -30,8 +30,8 @@ Predicts loan default on 32,581 real loans. On a held-out test set: ROC AUC 0.94
 <td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/quantum-bess-dispatch"><b>Quantum Battery Dispatch</b></a><br>
 <a href="https://github.com/Letsapatiiso07/quantum-bess-dispatch"><img src="https://raw.githubusercontent.com/Letsapatiiso07/quantum-bess-dispatch/main/results/fig_example_day.png" alt="One day of GB power prices with the best charge and sell times, and how often QAOA measures each schedule"></a><br>
-QAOA on a simulated quantum computer schedules batteries on GB power prices for every day of 2025. For one battery, one measurement at depth 10 is the best schedule 42% of the time, against 1 in 2,048 for a random guess. For two batteries sharing a grid connection, an XY mixer finds the best schedule 13 times as often as the standard mixer, but a classical MILP solver still schedules 256 batteries.<br>
-<sub>Python · Qiskit · Qiskit Aer · NumPy · numba · SciPy (HiGHS)</sub>
+QAOA schedules batteries on GB power prices, on a simulator for every day of 2025 and on a real IBM quantum chip for 21 of them. At depth 4 on IBM's Fez chip, one measurement is the best schedule 11.6% of the time, against 17.8% on an ideal simulator and 1 in 2,048 for a random guess. In simulation, an XY mixer handles two batteries sharing a grid connection 13 times better than the standard mixer. An exact classical solver is still faster, and the README says so.<br>
+<sub>Python · Qiskit · IBM Quantum · NumPy · numba · SciPy (HiGHS)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Letsapatiiso07/bess-optimization"><b>Battery Dispatch Optimisation</b></a><br>
