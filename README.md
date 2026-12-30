@@ -61,6 +61,12 @@ Tracks bare ground at five South African mine sites from free Sentinel-2 images,
 A blade element momentum model of the NREL 5 MW turbine that matches NREL's published yearly energy within 0.6%, then reshapes the blade within load limits for a measured gain of 0.44%.<br>
 <sub>Python · SciPy · PyTorch · pymoo · Streamlit</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Letsapatiiso07/reservoir-decision-engine"><b>Reservoir Decision Engine</b></a><br>
+<a href="https://github.com/Letsapatiiso07/reservoir-decision-engine"><img src="https://raw.githubusercontent.com/Letsapatiiso07/reservoir-decision-engine/main/results/maps.png" alt="The hidden rock of a made-up oil field, the rock the engine worked out, and the four chosen well sites"></a><br>
+A simulator of oil, water and gas in rock, written from scratch. On SPE1, a standard industry test, it comes within 0.2% of Schlumberger's Eclipse on average. It learns a made-up field from its well records and picks four new wells: on the true rock, its plan ranks sixth of 1,820. It then prices the risk as an actuary would. Its forecast ranges are probably too narrow, and the README says so.<br>
+<sub>Python · NumPy · SciPy · Qiskit</sub>
+</td>
 </tr>
 </table>
 
